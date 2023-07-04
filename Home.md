@@ -5,4 +5,4 @@ Welcome to the QuanEstimation wiki!
 
 # Tutorials
 
-[Slides of tutorial](https://github.com/QuanEstimation/QuanEstimation/wiki/Tutorials)
+[Slides of tutorial](https://github.com/QuanEstimation/tutorial/blob/main/QuanEstimation_turorial_git.pdf)
